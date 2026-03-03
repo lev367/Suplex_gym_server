@@ -1,0 +1,13 @@
+﻿using System.ComponentModel.DataAnnotations;
+
+namespace suplex_projektmunka.Models.ItemPurchases
+{
+    public class Types
+    {
+        [Key]
+        public int Id { get; set; }
+
+        [MaxLength(255)]
+        public string? Type { get; set; }
+    }
+}
