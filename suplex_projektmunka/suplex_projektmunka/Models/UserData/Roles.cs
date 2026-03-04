@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using suplex_projektmunka.Models.ItemPurchases;
+using System.ComponentModel.DataAnnotations;
 
 namespace suplex_projektmunka.Models.UserData
 {
@@ -15,5 +16,8 @@ namespace suplex_projektmunka.Models.UserData
         public DateTime CreatedAt { get; set; }
         public DateTime ModifiedAt { get; set; }
         public bool IsActive { get; set; }
+
+        public ICollection<User> Users { get; set; } = new List<User>();
+
     }
 }

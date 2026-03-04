@@ -3,20 +3,40 @@
   "WorkspaceRootPath": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\itempurchases\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\itempurchases\\items.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\context\\gymcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\context\\gymcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\userdata\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\userdata\\users.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\userdata\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\userdata\\settings.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\userdata\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\userdata\\roles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\userdata\\billingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\userdata\\billingaddress.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\frontendextradata\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\frontendextradata\\equipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\frontendextradata\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\frontendextradata\\news.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\itempurchases\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\itempurchases\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\itempurchases\\cartitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\itempurchases\\cartitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
-      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\itempurchases\\purchasedetails.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -25,6 +45,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\itempurchases\\purchaseitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\itempurchases\\purchaseitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|u:\\projektmunka\\backend\\suplex_projektmunka\\suplex_projektmunka\\models\\itempurchases\\types.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8EB594E1-0F70-4B0F-AE45-28300691C28C}|suplex_projektmunka\\suplex_projektmunka.csproj|solutionrelative:suplex_projektmunka\\models\\itempurchases\\types.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -34,83 +58,162 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 11,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Program.cs",
-              "RelativeDocumentMoniker": "suplex_projektmunka\\Program.cs",
-              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Program.cs",
-              "RelativeToolTip": "suplex_projektmunka\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAnAAAAAAAAAA==",
+              "DocumentIndex": 2,
+              "Title": "Settings.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\Settings.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\UserData\\Settings.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\Settings.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\UserData\\Settings.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T09:30:32.296Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "GymContext.cs",
-              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\Context\\GymContext.cs",
-              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\Context\\GymContext.cs",
-              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\Context\\GymContext.cs",
-              "RelativeToolTip": "suplex_projektmunka\\Models\\Context\\GymContext.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAnAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-25T09:27:11.575Z",
+              "WhenOpened": "2026-02-27T07:05:56.662Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\appsettings.json",
-              "RelativeDocumentMoniker": "suplex_projektmunka\\appsettings.json",
-              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\appsettings.json",
-              "RelativeToolTip": "suplex_projektmunka\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2026-02-25T09:24:22.329Z",
+              "Title": "Roles.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\Roles.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\UserData\\Roles.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\Roles.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\UserData\\Roles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:05:55.296Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "CartItems.cs",
-              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
-              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
-              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
-              "RelativeToolTip": "suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 4,
+              "Title": "BillingAddress.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\BillingAddress.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\UserData\\BillingAddress.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\BillingAddress.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\UserData\\BillingAddress.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T11:36:15.883Z",
+              "WhenOpened": "2026-02-27T07:05:53.696Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 5,
+              "Title": "Equipment.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\FrontendExtraData\\Equipment.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\FrontendExtraData\\Equipment.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\FrontendExtraData\\Equipment.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\FrontendExtraData\\Equipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:05:51.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "News.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\FrontendExtraData\\News.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\FrontendExtraData\\News.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\FrontendExtraData\\News.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\FrontendExtraData\\News.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:05:50.281Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Types.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\Types.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\ItemPurchases\\Types.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\Types.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\ItemPurchases\\Types.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:05:10.961Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartItems.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\ItemPurchases\\CartItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:05:06.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\Cart.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\ItemPurchases\\Cart.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\Cart.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\ItemPurchases\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:05:05.304Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
               "Title": "PurchaseItems.cs",
               "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\PurchaseItems.cs",
               "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\ItemPurchases\\PurchaseItems.cs",
               "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\PurchaseItems.cs",
               "RelativeToolTip": "suplex_projektmunka\\Models\\ItemPurchases\\PurchaseItems.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T11:26:13.814Z"
+              "WhenOpened": "2026-02-27T07:03:54.589Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
+              "DocumentIndex": 9,
               "Title": "PurchaseDetails.cs",
               "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\PurchaseDetails.cs",
               "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\ItemPurchases\\PurchaseDetails.cs",
               "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\PurchaseDetails.cs",
               "RelativeToolTip": "suplex_projektmunka\\Models\\ItemPurchases\\PurchaseDetails.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-23T11:25:51.81Z",
+              "WhenOpened": "2026-02-27T07:02:27.997Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Users.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\Users.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\UserData\\Users.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\UserData\\Users.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\UserData\\Users.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:01:37.875Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Items.cs",
+              "DocumentMoniker": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\Items.cs",
+              "RelativeDocumentMoniker": "suplex_projektmunka\\Models\\ItemPurchases\\Items.cs",
+              "ToolTip": "U:\\PROJEKTMUNKA\\Backend\\suplex_projektmunka\\suplex_projektmunka\\Models\\ItemPurchases\\Items.cs",
+              "RelativeToolTip": "suplex_projektmunka\\Models\\ItemPurchases\\Items.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-27T07:01:51.635Z",
               "EditorCaption": ""
             }
           ]

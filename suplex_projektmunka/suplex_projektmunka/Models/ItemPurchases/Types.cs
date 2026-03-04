@@ -9,5 +9,8 @@ namespace suplex_projektmunka.Models.ItemPurchases
 
         [MaxLength(255)]
         public string? Type { get; set; }
+
+
+        public ICollection<Item> Items { get; set; } = new List<Item>();
     }
 }

@@ -3,7 +3,7 @@ using System.ComponentModel.DataAnnotations;
 
 namespace suplex_projektmunka.Models.UserData
 {
-    public class Users
+    public class User
     {
         [Key]
         public int Id { get; set; }
@@ -31,7 +31,13 @@ namespace suplex_projektmunka.Models.UserData
         public int Settings_id { get; set; }
 
 
-        public PurchaseDetails? PurchaseDetails { get; set; }
-        public Cart Cart { get; set; }
+        public PurchaseDetail? PurchaseDetail { get; set; }
+        public Cart? Cart { get; set; }
+        public Roles Roles { get; set; } = null!;
+        public BillingAddress BillingAddress { get; set; } = null!;
+        public Settings Settings { get; set; } = null!;
+        public ICollection<Cart> Carts { get; set; } = new List<Cart>();
+        
+
     }
 }

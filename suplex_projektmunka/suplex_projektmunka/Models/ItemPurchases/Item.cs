@@ -2,7 +2,7 @@
 
 namespace suplex_projektmunka.Models.ItemPurchases
 {
-    public class Items
+    public class Item
     {
         [Key]
         public int Id { get; set; }
@@ -19,11 +19,14 @@ namespace suplex_projektmunka.Models.ItemPurchases
         public int Type_id { get; set; }
 
 
-
-
         public DateTime CreatedAt { get; set; }
         public DateTime ModifiedAt { get; set; }
         public bool IsActive { get; set; }
+
+
+        public CartItem? CartItem { get; set; } 
+        public ICollection<PurchaseItem> PurchaseItems { get; set; } = new List<PurchaseItem>(); //1-to-many kapcs
+        public Types? Type { get; set; } //navigation property a Types entitáshoz
 
 
     }

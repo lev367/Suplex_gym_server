@@ -1,4 +1,5 @@
-﻿using System.ComponentModel.DataAnnotations;
+﻿using suplex_projektmunka.Models.UserData;
+using System.ComponentModel.DataAnnotations;
 
 namespace suplex_projektmunka.Models.ItemPurchases
 {
@@ -12,5 +13,9 @@ namespace suplex_projektmunka.Models.ItemPurchases
 
         public DateTime CreatedAt { get; set; }
         public DateTime ModifiedAt { get; set; }
+
+        public int Cart_id { get; set; }
+        public ICollection<CartItem> CartItems { get; set; } = new List<CartItem>();
+        public User User { get; set; } = null!;
     }
 }

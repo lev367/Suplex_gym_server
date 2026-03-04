@@ -12,9 +12,10 @@ namespace suplex_projektmunka.Models.UserData
         [MaxLength(255)]
         public string Language { get; set; }
 
-
         public DateTime CreatedAt { get; set; }
         public DateTime ModifiedAt { get; set; }
         public bool IsActive { get; set; }
+
+        public ICollection<User> Users { get; set; } = new List<User>();
     }
 }

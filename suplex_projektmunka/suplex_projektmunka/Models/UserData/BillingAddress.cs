@@ -22,9 +22,10 @@ namespace suplex_projektmunka.Models.UserData
         public string? State { get; set; }
 
 
-
         public DateTime CreatedAt { get; set; }
         public DateTime ModifiedAt { get; set; }
         public bool IsActive { get; set; }
+
+        public ICollection<User> Users { get; set; } = new List<User>();
     }
 }

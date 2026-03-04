@@ -2,7 +2,7 @@
 
 namespace suplex_projektmunka.Models.ItemPurchases
 {
-    public class PurchaseItems
+    public class PurchaseItem
     {
         [Key]
         public int Id { get; set; }
@@ -12,5 +12,8 @@ namespace suplex_projektmunka.Models.ItemPurchases
 
         public DateTime Created { get; set; }
         public DateTime Modified { get; set; }
+
+        public Item Item { get; set; } = null!;
+        public PurchaseDetail? PurchaseDetail { get; set; }
     }
 }
